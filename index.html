@@ -1,0 +1,1259 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9l黑爆料网_网络黑料档案_爆料事件合集</title>
+<meta name="description" content="9l黑爆料网收录网络黑料档案、爆料事件时间线与社区讨论，提供具体条目名称、事件摘要、可信度分层与消费路径，适合关注网络舆论与爆料文化的读者查阅。">
+<meta name="keywords" content="黑料档案,爆料事件,网络舆论,事件时间线,社区讨论">
+<style>
+:root{
+  --bg:#0d0f14;
+  --bg-soft:#12151d;
+  --panel:#161a24;
+  --panel-2:#1c2130;
+  --line:#262c3c;
+  --line-soft:#1f2534;
+  --text:#e7eaf1;
+  --text-dim:#9aa3b6;
+  --text-mute:#6d768c;
+  --accent:#e8434f;
+  --accent-soft:#ff6b74;
+  --accent-dim:rgba(232,67,79,.12);
+  --gold:#e6b455;
+  --cyan:#4fb6c9;
+  --radius:10px;
+  --radius-sm:6px;
+  --shadow:0 8px 28px rgba(0,0,0,.35);
+  --stick:96px;
+  --maxw:1360px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick)}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent-soft);outline-offset:2px;border-radius:4px}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer}
+
+/* ============ 吸顶公告条 ============ */
+.announce{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,#2a1116,#1a1420 55%,#141824);
+  border-bottom:1px solid #3a1e26;
+  font-size:13px;
+}
+.announce-inner{
+  max-width:var(--maxw);margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.announce-tag{
+  flex:none;display:inline-flex;align-items:center;gap:6px;
+  background:var(--accent);color:#fff;font-weight:700;
+  padding:1px 9px;border-radius:20px;font-size:12px;letter-spacing:.5px;
+}
+.announce-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:blink 1.4s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+.announce-text{color:#e3c9cc;flex:1;min-width:220px}
+.announce-text b{color:#fff;font-weight:600}
+.announce-link{color:var(--accent-soft);font-weight:600;white-space:nowrap}
+.announce-link:hover{text-decoration:underline}
+
+/* ============ 吸顶页头 ============ */
+.header{
+  position:sticky;top:37px;z-index:55;
+  background:rgba(13,15,20,.94);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:22px;height:59px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-logo{width:32px;height:32px;flex:none}
+.brand-text{font-size:19px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.brand-text em{font-style:normal;color:var(--accent-soft)}
+.nav{display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav::-webkit-scrollbar{display:none}
+.nav a{
+  padding:6px 11px;border-radius:var(--radius-sm);font-size:14px;color:var(--text-dim);
+  white-space:nowrap;transition:.15s;
+}
+.nav a:hover{color:#fff;background:var(--panel-2)}
+.nav a.on{color:#fff;background:var(--accent-dim);box-shadow:inset 0 0 0 1px rgba(232,67,79,.3)}
+.header-actions{display:flex;align-items:center;gap:10px;flex:none}
+.btn-ghost{
+  border:1px solid var(--line);background:transparent;color:var(--text-dim);
+  padding:6px 13px;border-radius:var(--radius-sm);font-size:13px;transition:.15s;
+}
+.btn-ghost:hover{color:#fff;border-color:var(--accent);background:var(--accent-dim)}
+.btn-solid{
+  border:0;background:var(--accent);color:#fff;padding:7px 15px;border-radius:var(--radius-sm);
+  font-size:13px;font-weight:600;transition:.15s;
+}
+.btn-solid:hover{background:var(--accent-soft)}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(232,67,79,.16),transparent 62%),
+    radial-gradient(700px 320px at 12% 110%,rgba(79,182,201,.09),transparent 60%),
+    var(--bg-soft);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:48px 20px 44px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;letter-spacing:2px;color:var(--accent-soft);
+  border:1px solid rgba(232,67,79,.35);background:var(--accent-dim);
+  padding:3px 12px;border-radius:20px;margin-bottom:18px;font-weight:600;
+}
+.hero h1{font-size:clamp(30px,4.6vw,48px);letter-spacing:1px;margin-bottom:16px}
+.hero h1 span{color:var(--accent-soft)}
+.hero-desc{color:var(--text-dim);font-size:15.5px;max-width:560px;margin-bottom:24px}
+.hero-desc b{color:var(--text);font-weight:600}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{
+  font-size:12.5px;color:var(--text-dim);border:1px solid var(--line);
+  padding:3px 11px;border-radius:20px;background:var(--panel);
+}
+.chip b{color:var(--gold);font-weight:700}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-cta .btn-solid{padding:10px 22px;font-size:14px}
+.hero-cta .btn-ghost{padding:9px 20px;font-size:14px}
+
+/* 首屏视觉 */
+.hero-visual{position:relative;aspect-ratio:1/.86;max-width:440px;justify-self:end;width:100%}
+.hero-visual svg{width:100%;height:100%}
+.hero-badge{
+  position:absolute;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:9px 13px;box-shadow:var(--shadow);font-size:12px;
+}
+.hero-badge b{display:block;font-size:15px;color:var(--accent-soft);line-height:1.2}
+.hero-badge span{color:var(--text-mute)}
+.hero-badge.b1{top:4%;left:-2%}
+.hero-badge.b2{bottom:14%;right:-3%}
+.hero-badge.b3{bottom:-2%;left:12%}
+
+/* ============ 主布局：左侧单栏 ============ */
+.layout{
+  max-width:var(--maxw);margin:0 auto;padding:34px 20px 60px;
+  display:grid;grid-template-columns:222px minmax(0,1fr);gap:34px;align-items:start;
+}
+.side{position:sticky;top:calc(var(--stick) + 8px);align-self:start}
+.side-block{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:16px}
+.side-title{
+  font-size:12px;letter-spacing:1.5px;color:var(--text-mute);font-weight:700;
+  margin-bottom:12px;display:flex;align-items:center;gap:7px;
+}
+.side-title::before{content:"";width:3px;height:12px;background:var(--accent);border-radius:2px}
+.side-nav a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:7px 9px;border-radius:var(--radius-sm);font-size:13.5px;color:var(--text-dim);transition:.15s;
+}
+.side-nav a:hover{background:var(--panel-2);color:#fff}
+.side-nav a em{font-style:normal;font-size:11px;color:var(--text-mute);background:var(--bg);padding:0 6px;border-radius:10px;line-height:18px}
+.side-nav a:hover em{color:var(--accent-soft)}
+.side-stat{display:flex;justify-content:space-between;font-size:13px;color:var(--text-dim);padding:5px 0;border-bottom:1px dashed var(--line-soft)}
+.side-stat:last-child{border-bottom:0}
+.side-stat b{color:var(--text);font-variant-numeric:tabular-nums}
+.side-note{font-size:12.5px;color:var(--text-mute);line-height:1.7}
+
+main{min-width:0}
+.section{margin-bottom:46px}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.section-title{font-size:21px;letter-spacing:.5px;display:flex;align-items:center;gap:10px}
+.section-title::before{content:"";width:4px;height:19px;background:var(--accent);border-radius:2px;flex:none}
+.section-sub{font-size:13px;color:var(--text-mute)}
+.section-link{font-size:13px;color:var(--text-dim);border-bottom:1px dashed var(--line);padding-bottom:1px}
+.section-link:hover{color:var(--accent-soft);border-color:var(--accent)}
+
+/* 概览 */
+.overview{
+  background:linear-gradient(160deg,var(--panel),var(--bg-soft));
+  border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;
+}
+.overview p{color:#c3cadb;margin-bottom:14px;font-size:14.6px}
+.overview p:last-child{margin-bottom:0}
+.overview b{color:var(--accent-soft);font-weight:600}
+.overview .hl{color:var(--gold);font-weight:600}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.18s;
+}
+.card:hover{border-color:rgba(232,67,79,.45);transform:translateY(-2px);box-shadow:var(--shadow)}
+.card-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card-cover img{width:100%;height:100%;object-fit:cover;transition:.35s}
+.card:hover .card-cover img{transform:scale(1.04)}
+.card-type{
+  position:absolute;top:9px;left:9px;background:rgba(13,15,20,.82);color:var(--accent-soft);
+  font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:4px;letter-spacing:.5px;
+  border:1px solid rgba(232,67,79,.35);backdrop-filter:blur(4px);
+}
+.card-heat{
+  position:absolute;bottom:9px;right:9px;background:rgba(13,15,20,.82);
+  font-size:11.5px;color:var(--gold);padding:2px 9px;border-radius:4px;font-variant-numeric:tabular-nums;
+}
+.card-body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:9px;flex:1}
+.card-title{font-size:15.5px;line-height:1.45}
+.card-title a:hover{color:var(--accent-soft)}
+.card-desc{font-size:13px;color:var(--text-dim);line-height:1.68;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11.5px;color:var(--text-mute);background:var(--bg);border:1px solid var(--line-soft);
+  padding:1px 8px;border-radius:4px;white-space:nowrap;
+}
+.tag:hover{color:var(--accent-soft);border-color:rgba(232,67,79,.4)}
+.card-foot{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--text-mute);border-top:1px solid var(--line-soft);padding-top:9px}
+.card-foot .score{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* 最新更新列表 */
+.updates{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+.update-item{
+  display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:12px 18px;border-bottom:1px solid var(--line-soft);transition:.15s;
+}
+.update-item:last-child{border-bottom:0}
+.update-item:hover{background:var(--panel-2)}
+.update-time{font-size:12px;color:var(--text-mute);font-variant-numeric:tabular-nums}
+.update-name{font-size:14.2px;font-weight:600;margin-bottom:2px}
+.update-name a:hover{color:var(--accent-soft)}
+.update-sum{font-size:12.8px;color:var(--text-dim);line-height:1.55}
+.update-badge{font-size:11.5px;padding:2px 9px;border-radius:12px;white-space:nowrap;font-weight:600}
+.bd-new{background:rgba(232,67,79,.15);color:var(--accent-soft);border:1px solid rgba(232,67,79,.3)}
+.bd-upd{background:rgba(79,182,201,.13);color:var(--cyan);border:1px solid rgba(79,182,201,.3)}
+.bd-hot{background:rgba(230,180,85,.13);color:var(--gold);border:1px solid rgba(230,180,85,.3)}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(152px,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px 16px;transition:.18s;display:flex;flex-direction:column;gap:5px;
+}
+.cat:hover{background:var(--panel-2);border-color:rgba(232,67,79,.42);transform:translateY(-2px)}
+.cat-name{font-size:15px;font-weight:700}
+.cat-num{font-size:12px;color:var(--text-mute)}
+.cat-num b{color:var(--accent-soft);font-weight:700}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 30px;
+}
+.deep h3{font-size:16.5px;margin:24px 0 10px;color:#fff;display:flex;align-items:center;gap:9px}
+.deep h3:first-child{margin-top:0}
+.deep h3::before{content:"";width:6px;height:6px;background:var(--accent);border-radius:50%;flex:none}
+.deep p{color:#c3cadb;font-size:14.4px;margin-bottom:12px}
+.deep b{color:var(--accent-soft);font-weight:600}
+.deep ul{display:flex;flex-direction:column;gap:8px;margin:4px 0 14px}
+.deep li{position:relative;padding-left:18px;font-size:14.2px;color:#c3cadb;line-height:1.7}
+.deep li::before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:1px;background:var(--gold);transform:rotate(45deg)}
+.deep li b{color:#fff;font-weight:600}
+
+/* 体验指南：编号步骤 */
+.steps{display:grid;gap:12px;counter-reset:step}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 18px 16px 60px;position:relative;counter-increment:step;
+}
+.step::before{
+  content:counter(step,decimal-leading-zero);
+  position:absolute;left:18px;top:16px;font-size:15px;font-weight:800;color:var(--accent-soft);
+  font-variant-numeric:tabular-nums;
+  border-right:1px solid var(--line);padding-right:12px;line-height:1.5;
+}
+.step h4{font-size:14.5px;margin-bottom:5px}
+.step p{font-size:13.2px;color:var(--text-dim);line-height:1.68}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:10px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq details[open]{border-color:rgba(232,67,79,.4)}
+.faq summary{
+  padding:14px 18px;font-size:14.5px;font-weight:600;cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:18px;color:var(--accent-soft);font-weight:400;line-height:1;flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq summary:hover{background:var(--panel-2)}
+.faq-ans{padding:0 18px 16px;font-size:13.6px;color:var(--text-dim);line-height:1.78}
+.faq-ans b{color:var(--text);font-weight:600}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:14px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;
+  display:flex;flex-direction:column;gap:8px;
+}
+.comment-top{display:flex;align-items:center;gap:9px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:12px;font-weight:700;color:#fff;
+}
+.comment-name{font-size:13.2px;font-weight:600}
+.comment-meta{margin-left:auto;font-size:11.5px;color:var(--text-mute)}
+.comment-text{font-size:13.2px;color:var(--text-dim);line-height:1.7}
+.comment-ref{font-size:11.8px;color:var(--accent-soft)}
+
+/* 相关资讯 */
+.news{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+.news-item{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;padding:16px;border-bottom:1px solid var(--line-soft);transition:.15s}
+.news-item:last-child{border-bottom:0}
+.news-item:hover{background:var(--panel-2)}
+.news-thumb{aspect-ratio:3/2;border-radius:var(--radius-sm);overflow:hidden;background:var(--panel-2)}
+.news-thumb img{width:100%;height:100%;object-fit:cover}
+.news-title{font-size:14.6px;font-weight:600;margin-bottom:5px}
+.news-title a:hover{color:var(--accent-soft)}
+.news-date{font-size:11.8px;color:var(--text-mute);margin-bottom:4px;font-variant-numeric:tabular-nums}
+.news-sum{font-size:12.9px;color:var(--text-dim);line-height:1.65}
+
+/* 相关推荐：标签索引 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rel-tags a{
+  font-size:13px;padding:7px 15px;border-radius:20px;background:var(--panel);
+  border:1px solid var(--line);color:var(--text-dim);transition:.15s;
+}
+.rel-tags a:hover{color:#fff;background:var(--accent-dim);border-color:rgba(232,67,79,.45)}
+
+/* 榜单 */
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank-item{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 18px;border-bottom:1px solid var(--line-soft)}
+.rank-item:last-child{border-bottom:0}
+.rank-no{font-size:16px;font-weight:800;font-style:italic;color:var(--text-mute);font-variant-numeric:tabular-nums}
+.rank-item:nth-child(1) .rank-no{color:var(--accent)}
+.rank-item:nth-child(2) .rank-no{color:var(--gold)}
+.rank-item:nth-child(3) .rank-no{color:var(--cyan)}
+.rank-name{font-size:14.2px;font-weight:600}
+.rank-sub{font-size:12.2px;color:var(--text-mute);margin-top:1px}
+.rank-val{font-size:12.5px;color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:26px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:16px}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-31px;top:6px;width:9px;height:9px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--accent);
+}
+.tl-date{font-size:12px;color:var(--accent-soft);font-weight:700;margin-bottom:2px;font-variant-numeric:tabular-nums}
+.tl-title{font-size:14.2px;font-weight:600;margin-bottom:2px}
+.tl-desc{font-size:12.9px;color:var(--text-dim);line-height:1.65}
+
+/* 页尾 */
+.footer{border-top:1px solid var(--line);background:var(--bg-soft);margin-top:20px}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:42px 20px 26px}
+.footer-grid{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:32px;margin-bottom:32px}
+.footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.footer-desc{font-size:13px;color:var(--text-mute);line-height:1.75;max-width:320px}
+.footer-h{font-size:12.5px;letter-spacing:1.5px;color:var(--text-dim);font-weight:700;margin-bottom:13px}
+.footer-links{display:flex;flex-direction:column;gap:8px}
+.footer-links a{font-size:13px;color:var(--text-mute)}
+.footer-links a:hover{color:var(--accent-soft)}
+.footer-bottom{border-top:1px solid var(--line-soft);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.2px;color:var(--text-mute)}
+.footer-bottom span b{color:var(--text-dim);font-weight:600}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:26px}
+  .side{position:static;order:2}
+  .side-block{margin-bottom:14px}
+  .hero-inner{grid-template-columns:minmax(0,1fr);gap:30px;padding:38px 20px}
+  .hero-visual{justify-self:center;max-width:360px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:26px}
+  .header-inner{gap:14px}
+}
+@media (max-width:740px){
+  :root{--stick:92px}
+  body{font-size:14.5px}
+  .announce-inner{padding:6px 14px;font-size:12px;gap:8px}
+  .announce-link{display:none}
+  .header-inner{height:auto;padding:9px 14px;flex-wrap:wrap;gap:9px}
+  .nav{order:3;width:100%;flex:none}
+  .header-actions{margin-left:auto}
+  .layout{padding:22px 14px 44px}
+  .hero-inner{padding:28px 14px 30px}
+  .hero h1{font-size:28px}
+  .section{margin-bottom:36px}
+  .overview{padding:20px 18px}
+  .deep{padding:20px 18px}
+  .update-item{grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;padding:11px 14px}
+  .update-time{grid-column:1/-1;font-size:11.5px}
+  .news-item{grid-template-columns:96px minmax(0,1fr);gap:12px;padding:13px}
+  .footer-grid{grid-template-columns:1fr;gap:22px}
+  .step{padding-left:52px}
+  .step::before{left:14px;font-size:14px;padding-right:9px}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+}
+@media (max-width:400px){
+  .card-grid,.comments{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- ============ 吸顶公告条 ============ -->
+<div class="announce">
+  <div class="announce-inner">
+    <span class="announce-tag">更新</span>
+    <span class="announce-text">本周新增 <b>12 份黑料档案</b>，<b>「某选秀剪辑争议」</b>时间线补齐 4 个节点，可信度分层已复核。</span>
+    <a class="announce-link" href="#updates">查看更新条目 →</a>
+  </div>
+</div>
+
+<!-- ============ 吸顶页头 ============ -->
+<header class="header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="9l黑爆料网首页">
+      <svg class="brand-logo" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e8434f"/>
+            <stop offset="1" stop-color="#8e1f2c"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#lg1)"/>
+        <path d="M11 13h18v3.4H11zM11 19.2h12v3.4H11zM11 25.4h18v3.4H11z" fill="#fff" opacity=".92"/>
+        <circle cx="29.5" cy="20.9" r="2.4" fill="#ffd6d9"/>
+      </svg>
+      <span class="brand-text">9l黑<em>爆料</em>网</span>
+    </a>
+    <nav class="nav" aria-label="主题导航">
+      <a href="#overview" class="on">领域概览</a>
+      <a href="#featured">精选档案</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">问答</a>
+      <a href="#comments">社区</a>
+      <a href="#news">资讯</a>
+      <a href="#rank">榜单</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn-ghost" type="button" id="jumpSearch">检索档案</button>
+      <a class="btn-solid" href="#featured">看本周精选</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ 首屏 ============ -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-kicker">网络爆料 · 档案化整理</span>
+      <h1>9l黑爆料网</h1>
+      <p class="hero-desc">把散落在社交平台、短视频与论坛里的 <b>黑料条目</b> 整理成可追溯的档案：每条包含事件名称、出现时间、原始出处线索与可信度分层，方便你判断该不该继续深挖。当前已归档 <b>1,286 份</b> 记录，覆盖选秀、直播、品牌公关、粉丝圈层等方向。</p>
+      <div class="hero-meta">
+        <span class="chip">已归档 <b>1,286</b> 条</span>
+        <span class="chip">本周新增 <b>12</b> 条</span>
+        <span class="chip">可信度复核 <b>93</b> 条</span>
+        <span class="chip">社区讨论 <b>4,720</b> 楼</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn-solid" href="#featured">浏览精选档案</a>
+        <a class="btn-ghost" href="#guide">先看消费路径</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 360 310">
+        <defs>
+          <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#1c2130"/>
+            <stop offset="1" stop-color="#12151d"/>
+          </linearGradient>
+          <linearGradient id="g3" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#e8434f"/>
+            <stop offset="1" stop-color="#e6b455"/>
+          </linearGradient>
+        </defs>
+        <rect x="18" y="14" width="324" height="282" rx="18" fill="url(#g2)" stroke="#262c3c"/>
+        <rect x="40" y="40" width="150" height="10" rx="5" fill="#3a4258"/>
+        <rect x="40" y="60" width="96" height="8" rx="4" fill="#2a3143"/>
+        <rect x="40" y="88" width="280" height="1" fill="#262c3c"/>
+        <g>
+          <rect x="40" y="104" width="278" height="46" rx="8" fill="#1f2534" stroke="#2b3346"/>
+          <circle cx="63" cy="127" r="9" fill="none" stroke="#e8434f" stroke-width="2"/>
+          <path d="M59 127l3 3 5-6" stroke="#e8434f" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <rect x="82" y="116" width="130" height="8" rx="4" fill="#3a4258"/>
+          <rect x="82" y="131" width="86" height="7" rx="3.5" fill="#2a3143"/>
+          <rect x="262" y="118" width="42" height="18" rx="9" fill="rgba(232,67,79,.18)" stroke="rgba(232,67,79,.5)"/>
+        </g>
+        <g>
+          <rect x="40" y="160" width="278" height="46" rx="8" fill="#1f2534" stroke="#2b3346"/>
+          <circle cx="63" cy="183" r="9" fill="none" stroke="#e6b455" stroke-width="2"/>
+          <path d="M63 179v6M63 188v1" stroke="#e6b455" stroke-width="2" stroke-linecap="round"/>
+          <rect x="82" y="172" width="118" height="8" rx="4" fill="#3a4258"/>
+          <rect x="82" y="187" width="102" height="7" rx="3.5" fill="#2a3143"/>
+          <rect x="262" y="174" width="42" height="18" rx="9" fill="rgba(230,180,85,.15)" stroke="rgba(230,180,85,.45)"/>
+        </g>
+        <g>
+          <rect x="40" y="216" width="278" height="46" rx="8" fill="#1f2534" stroke="#2b3346"/>
+          <circle cx="63" cy="239" r="9" fill="none" stroke="#4fb6c9" stroke-width="2"/>
+          <path d="M63 234v6h5" stroke="#4fb6c9" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <rect x="82" y="228" width="140" height="8" rx="4" fill="#3a4258"/>
+          <rect x="82" y="243" width="72" height="7" rx="3.5" fill="#2a3143"/>
+          <rect x="262" y="230" width="42" height="18" rx="9" fill="rgba(79,182,201,.14)" stroke="rgba(79,182,201,.42)"/>
+        </g>
+        <rect x="40" y="276" width="80" height="6" rx="3" fill="url(#g3)" opacity=".8"/>
+      </svg>
+      <div class="hero-badge b1"><b>第 8 版</b><span>时间线已复核</span></div>
+      <div class="hero-badge b2"><b>可信度 B 级</b><span>有原始截图</span></div>
+      <div class="hero-badge b3"><b>本周 +12</b><span>新增黑料档案</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 主布局：左侧单栏 ============ -->
+<div class="layout">
+
+  <!-- 侧栏 -->
+  <aside class="side" aria-label="频道与数据">
+    <div class="side-block">
+      <div class="side-title">频道索引</div>
+      <nav class="side-nav">
+        <a href="#categories">选秀争议<em>216</em></a>
+        <a href="#categories">直播翻车<em>178</em></a>
+        <a href="#categories">品牌公关<em>154</em></a>
+        <a href="#categories">粉丝圈层<em>141</em></a>
+        <a href="#categories">短视频剪辑<em>129</em></a>
+        <a href="#categories">带货售后<em>118</em></a>
+        <a href="#categories">艺人合约<em>96</em></a>
+        <a href="#categories">赛事判罚<em>84</em></a>
+      </nav>
+    </div>
+    <div class="side-block">
+      <div class="side-title">档案数据</div>
+      <div class="side-stat"><span>已归档</span><b>1,286</b></div>
+      <div class="side-stat"><span>待复核</span><b>47</b></div>
+      <div class="side-stat"><span>已辟谣</span><b>132</b></div>
+      <div class="side-stat"><span>本周更新</span><b>12</b></div>
+    </div>
+    <div class="side-block">
+      <div class="side-title">阅读提示</div>
+      <p class="side-note">档案标注 A/B/C 三级可信度：A 级有原始截图与多方交叉印证，B 级有单方实证，C 级仅为社区传闻。引用前请自行核对原始出处。</p>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main>
+
+    <!-- 1. 领域概览 -->
+    <section class="section" id="overview">
+      <div class="section-head">
+        <h2 class="section-title">网络黑料档案是什么</h2>
+        <span class="section-sub">先弄清领域边界，再决定要不要投入时间</span>
+      </div>
+      <div class="overview">
+        <p><b>9l黑爆料网</b> 所整理的“黑料”，指的是在公开社交平台上被反复传播、并带有一定事实线索的争议性内容：某场直播中的失言片段、某档选秀节目流出的剪辑版本、某品牌带货环节的售后纠纷、某位艺人合约期的分成争议。它们不是单纯的情绪吐槽，而是能指向具体时间、具体主体、具体证据的条目。</p>
+        <p>当前值得关注的方向大致分四类。<span class="hl">第一类是选秀与综艺剪辑争议</span>，核心在于成片与原始素材的差异，通常伴随现场观众口述与未播片段流出；<span class="hl">第二类是直播与短视频翻车</span>，多为即时反应被截取，判断关键在于是否有完整上下文；<span class="hl">第三类是品牌与带货售后</span>，涉及承诺不兑现、退换货扯皮，凭证以订单截图为主；<span class="hl">第四类是合约与分成纠纷</span>，披露周期长、信息碎片多，最需要时间线梳理。</p>
+        <p>每一份档案都按“事件名—发生时间—原始出处—证据类型—可信度”五段结构登记，读者可以据此决定是只看摘要，还是继续追原始材料。对只是想了解舆论脉络的人，摘要和可信度分层已经够用；对需要引用的人，原始出处线索比结论更重要。</p>
+      </div>
+    </section>
+
+    <!-- 2. 精选内容推荐 -->
+    <section class="section" id="featured">
+      <div class="section-head">
+        <h2 class="section-title">本周精选黑料档案</h2>
+        <a class="section-link" href="#updates">全部新增条目</a>
+      </div>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/heiliao-xuanxiu21/400/300" alt="选秀节目剪辑争议档案封面" width="400" height="300" loading="lazy">
+            <span class="card-type">选秀争议</span>
+            <span class="card-heat">热度 9.4</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#deep">某选秀二公剪辑版本差异</a></h3>
+            <p class="card-desc">现场观众记录与成片在投票环节顺序上不一致，档案收录 6 段口述与 2 张现场拍摄的计时屏照片，可对照还原剪辑点。</p>
+            <div class="card-tags"><span class="tag">剪辑争议</span><span class="tag">投票顺序</span><span class="tag">现场口述</span></div>
+            <div class="card-foot"><span>可信度 <b>A</b></span><span class="score">9.4</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/heiliao-zhibo35/400/300" alt="直播失言片段档案封面" width="400" height="300" loading="lazy">
+            <span class="card-type">直播翻车</span>
+            <span class="card-heat">热度 8.9</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#deep">带货主播价格口误事件</a></h3>
+            <p class="card-desc">直播中把原价与到手价说反，导致下单用户实际支付高于宣传价，档案包含 3 段完整录屏与平台补偿公告截图。</p>
+            <div class="card-tags"><span class="tag">价格口误</span><span class="tag">录屏证据</span><span class="tag">补偿公告</span></div>
+            <div class="card-foot"><span>可信度 <b>A</b></span><span class="score">8.9</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/heiliao-pinpai08/400/300" alt="品牌售后纠纷档案封面" width="400" height="300" loading="lazy">
+            <span class="card-type">品牌公关</span>
+            <span class="card-heat">热度 8.2</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#deep">某美妆品牌退换货扯皮记录</a></h3>
+            <p class="card-desc">37 位用户提交的售后对话截图，显示客服对同一活动规则给出三种不同答复口径，档案按时间顺序归并。</p>
+            <div class="card-tags"><span class="tag">售后扯皮</span><span class="tag">客服口径</span><span class="tag">订单截图</span></div>
+            <div class="card-foot"><span>可信度 <b>B</b></span><span class="score">8.2</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/heiliao-fensi14/400/300" alt="粉丝圈层集资争议档案封面" width="400" height="300" loading="lazy">
+            <span class="card-type">粉丝圈层</span>
+            <span class="card-heat">热度 8.7</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#deep">生日应援集资账目质疑</a></h3>
+            <p class="card-desc">应援站公布的支出明细中，物料单价与市场价差距明显，档案整理了 4 张公示表与对应电商页面价格对比。</p>
+            <div class="card-tags"><span class="tag">集资账目</span><span class="tag">支出明细</span><span class="tag">价格对比</span></div>
+            <div class="card-foot"><span>可信度 <b>B</b></span><span class="score">8.7</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/heiliao-heyue42/400/300" alt="艺人合约分成争议档案封面" width="400" height="300" loading="lazy">
+            <span class="card-type">合约纠纷</span>
+            <span class="card-heat">热度 8.0</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#deep">练习生解约违约金争议</a></h3>
+            <p class="card-desc">合同截图显示培训费用与违约金计算方式存在多种版本，档案按签约年份分组，标注每版的差异条款位置。</p>
+            <div class="card-tags"><span class="tag">违约金</span><span class="tag">合同截图</span><span class="tag">条款差异</span></div>
+            <div class="card-foot"><span>可信度 <b>B</b></span><span class="score">8.0</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/heiliao-saishi27/400/300" alt="赛事判罚争议档案封面" width="400" height="300" loading="lazy">
+            <span class="card-type">赛事判罚</span>
+            <span class="card-heat">热度 7.6</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#deep">城市赛决赛计时争议</a></h3>
+            <p class="card-desc">决胜局补时长度与官方公示不一致，档案收录现场计时器照片、转播画面时间码与赛后裁判说明三份材料。</p>
+            <div class="card-tags"><span class="tag">补时争议</span><span class="tag">时间码</span><span class="tag">裁判说明</span></div>
+            <div class="card-foot"><span>可信度 <b>A</b></span><span class="score">7.6</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/heiliao-jianji19/400/300" alt="短视频搬运剪辑档案封面" width="400" height="300" loading="lazy">
+            <span class="card-type">短视频剪辑</span>
+            <span class="card-heat">热度 7.3</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#deep">搬运视频断章取义争议</a></h3>
+            <p class="card-desc">原片 14 分钟被剪成 40 秒，前后语境被去除。档案并排放置原片时间码与二创版本，标出被删减的段落。</p>
+            <div class="card-tags"><span class="tag">断章取义</span><span class="tag">原片对照</span><span class="tag">二创剪辑</span></div>
+            <div class="card-foot"><span>可信度 <b>A</b></span><span class="score">7.3</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cover">
+            <img src="https://picsum.photos/seed/heiliao-daishou51/400/300" alt="直播带货售后争议档案封面" width="400" height="300" loading="lazy">
+            <span class="card-type">带货售后</span>
+            <span class="card-heat">热度 7.1</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="#deep">赠品未发货集体投诉</a></h3>
+            <p class="card-desc">活动页标注“下单即赠”，实际发货时赠品缺失。档案汇总 52 条订单号与客服答复，标注处理进度差异。</p>
+            <div class="card-tags"><span class="tag">赠品缺失</span><span class="tag">集体投诉</span><span class="tag">订单号</span></div>
+            <div class="card-foot"><span>可信度 <b>B</b></span><span class="score">7.1</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. 最新更新 -->
+    <section class="section" id="updates">
+      <div class="section-head">
+        <h2 class="section-title">最新更新与动态</h2>
+        <span class="section-sub">按时间倒序，标注新增 / 修订 / 热议</span>
+      </div>
+      <div class="updates">
+        <div class="update-item">
+          <span class="update-time">12-03 09:20</span>
+          <div>
+            <div class="update-name"><a href="#deep">某选秀二公剪辑版本差异</a></div>
+            <div class="update-sum">新增第 4 段现场观众口述，补充投票环节计时屏照片 1 张。</div>
+          </div>
+          <span class="update-badge bd-new">新增</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-02 21:47</span>
+          <div>
+            <div class="update-name"><a href="#deep">带货主播价格口误事件</a></div>
+            <div class="update-sum">平台补偿公告已发布，档案同步更新处理结果与退款范围。</div>
+          </div>
+          <span class="update-badge bd-upd">修订</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-02 16:05</span>
+          <div>
+            <div class="update-name"><a href="#deep">某美妆品牌退换货扯皮记录</a></div>
+            <div class="update-sum">客服口径新增第三种答复版本，时间线补至 11 月 28 日。</div>
+          </div>
+          <span class="update-badge bd-upd">修订</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-01 19:32</span>
+          <div>
+            <div class="update-name"><a href="#deep">生日应援集资账目质疑</a></div>
+            <div class="update-sum">应援站发布补充说明，档案标注为“待交叉核验”。</div>
+          </div>
+          <span class="update-badge bd-hot">热议</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">12-01 11:14</span>
+          <div>
+            <div class="update-name"><a href="#deep">搬运视频断章取义争议</a></div>
+            <div class="update-sum">原片发布者回应，提供完整 14 分钟版本，对照表已更新。</div>
+          </div>
+          <span class="update-badge bd-new">新增</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-30 22:08</span>
+          <div>
+            <div class="update-name"><a href="#deep">城市赛决赛计时争议</a></div>
+            <div class="update-sum">赛事方公布裁判说明全文，补时计算方式首次披露。</div>
+          </div>
+          <span class="update-badge bd-upd">修订</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-30 15:41</span>
+          <div>
+            <div class="update-name"><a href="#deep">练习生解约违约金争议</a></div>
+            <div class="update-sum">新增 2021 年签约版合同条款截图，与 2023 版并列比较。</div>
+          </div>
+          <span class="update-badge bd-new">新增</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-29 20:16</span>
+          <div>
+            <div class="update-name"><a href="#deep">赠品未发货集体投诉</a></div>
+            <div class="update-sum">已处理订单从 18 单升至 34 单，剩余 18 单仍在跟进。</div>
+          </div>
+          <span class="update-badge bd-upd">修订</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-29 10:03</span>
+          <div>
+            <div class="update-name"><a href="#deep">某综艺嘉宾镜头删减争议</a></div>
+            <div class="update-sum">新档案入库，收录播出前后两版预告片镜头对比。</div>
+          </div>
+          <span class="update-badge bd-new">新增</span>
+        </div>
+        <div class="update-item">
+          <span class="update-time">11-28 18:50</span>
+          <div>
+            <div class="update-name"><a href="#deep">短视频账号搬运署名争议</a></div>
+            <div class="update-sum">原作者提供发布时间戳，档案完成初步可信度评级 B。</div>
+          </div>
+          <span class="update-badge bd-hot">热议</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 分类入口 -->
+    <section class="section" id="categories">
+      <div class="section-head">
+        <h2 class="section-title">按类别找档案</h2>
+        <span class="section-sub">点击进入对应垂类索引</span>
+      </div>
+      <div class="cat-grid">
+        <a class="cat" href="#featured"><span class="cat-name">选秀争议</span><span class="cat-num"><b>216</b> 份档案</span></a>
+        <a class="cat" href="#featured"><span class="cat-name">直播翻车</span><span class="cat-num"><b>178</b> 份档案</span></a>
+        <a class="cat" href="#featured"><span class="cat-name">品牌公关</span><span class="cat-num"><b>154</b> 份档案</span></a>
+        <a class="cat" href="#featured"><span class="cat-name">粉丝圈层</span><span class="cat-num"><b>141</b> 份档案</span></a>
+        <a class="cat" href="#featured"><span class="cat-name">短视频剪辑</span><span class="cat-num"><b>129</b> 份档案</span></a>
+        <a class="cat" href="#featured"><span class="cat-name">带货售后</span><span class="cat-num"><b>118</b> 份档案</span></a>
+        <a class="cat" href="#featured"><span class="cat-name">艺人合约</span><span class="cat-num"><b>96</b> 份档案</span></a>
+        <a class="cat" href="#featured"><span class="cat-name">赛事判罚</span><span class="cat-num"><b>84</b> 份档案</span></a>
+      </div>
+    </section>
+
+    <!-- 5. 深度解析 -->
+    <section class="section" id="deep">
+      <div class="section-head">
+        <h2 class="section-title">深度解析：怎么判断一条黑料的成色</h2>
+      </div>
+      <div class="deep">
+        <p>同样叫“爆料”，证据强度差别可以很大。有人拿得出原始录屏与时间码，有人只有一张被转发多次的截图。在 <b>9l黑爆料网</b> 的档案结构里，判断一条内容值不值得继续投入时间，主要看三件事：证据类型、上下文完整度、以及是否存在利益相关方的单方叙述。</p>
+
+        <h3>证据类型决定可信度上限</h3>
+        <p>录屏与原始截图属于强证据，因为它们带有平台界面、时间戳与账号信息，篡改成本高。口述与转述属于弱证据，即使叙述者本人可信，也无法排除记忆偏差。档案把这两类分开登记，A 级通常要求至少一份强证据加一份独立来源，B 级只有单方强证据，C 级仅有口述或二手转述。</p>
+        <ul>
+          <li><b>强证据：</b>完整录屏、带时间码的转播画面、订单号与客服对话原始截图、合同扫描件。</li>
+          <li><b>中等证据：</b>现场照片、第三方媒体同期报道、可核验的公示表格。</li>
+          <li><b>弱证据：</b>匿名投稿、聊天记录转发、无出处的文字描述、二次剪辑片段。</li>
+        </ul>
+
+        <h3>上下文完整度比单句更关键</h3>
+        <p>直播与短视频类争议最容易失真。一段 40 秒的切片可能删掉了前提条件，让一句玩笑变成攻击，让一次口误变成故意。档案处理这类条目时，会并排放置原片时间码与传播版本，标出被剪掉的段落长度。读者如果只看传播版本，很容易得出与原片相反的结论。</p>
+
+        <h3>利益相关方叙述需要打折</h3>
+        <p>品牌方声明、经纪公司公告、应援站账目说明，都属于利益相关方叙述。它们不是不能采信，而是需要与第三方材料交叉。举例来说，退换货纠纷中品牌称“已按规则处理”，但用户提交的客服对话显示同一规则有三种口径，这时公告的证明力就明显下降。档案会把双方材料并列，不做单方面结论。</p>
+
+        <h3>时间线越长，越要警惕拼接</h3>
+        <p>合约与分成类条目往往横跨数年，信息碎片多，最容易被拼接成看似连贯的叙事。判断方法是看每个节点的原始出处是否独立：如果所有节点都来自同一个账号的整理帖，那它本质上仍是一条二手叙述，可信度不应高于 B 级。</p>
+      </div>
+    </section>
+
+    <!-- 6. 体验指南 -->
+    <section class="section" id="guide">
+      <div class="section-head">
+        <h2 class="section-title">观看路径：先看什么，怎么取舍</h2>
+        <span class="section-sub">按投入时间从短到长排列</span>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h4>先看摘要与可信度，不急着点原始材料</h4>
+          <p>每条档案顶部都有 60 字以内的摘要和 A/B/C 分级。如果只是想了解舆论在吵什么，摘要加分级已经足够，不必逐条翻录屏。</p>
+        </div>
+        <div class="step">
+          <h4>优先选 A 级里时间线完整的条目</h4>
+          <p>A 级且节点在 5 个以上的档案，通常能还原事件全貌。比如选秀剪辑争议，节点完整意味着你能看到播出前预告、播出后讨论、当事人回应三个阶段。</p>
+        </div>
+        <div class="step">
+          <h4>同类条目横向对比，看处理方式差异</h4>
+          <p>把两起带货售后纠纷放在一起看，重点不是谁更严重，而是平台补偿速度、客服口径统一度、公开说明详细程度的差别。这些差异比单条结论更有参考价值。</p>
+        </div>
+        <div class="step">
+          <h4>最后再决定要不要追原始出处</h4>
+          <p>需要引用或写作时，原始出处不可省略。档案提供的是线索位置，不是最终结论；核对原始材料这一步无法跳过。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq">
+      <div class="section-head">
+        <h2 class="section-title">常见问题</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>黑料档案一般多久更新一次？</summary>
+          <div class="faq-ans">常规条目按事件进展更新，热门条目通常 24—72 小时内补一次节点；冷门条目可能数周才修订。每周固定汇总一次新增清单，公告条会标出本周新增数量。</div>
+        </details>
+        <details>
+          <summary>A 级、B 级、C 级可信度具体差在哪？</summary>
+          <div class="faq-ans"><b>A 级</b>要求至少一份强证据加一份独立来源交叉印证；<b>B 级</b>只有单方强证据，尚缺独立来源；<b>C 级</b>仅有口述、匿名投稿或二手转述，未找到可核验材料。分级会随新材料调整。</div>
+        </details>
+        <details>
+          <summary>第一次接触这类内容，从哪条开始看比较好？</summary>
+          <div class="faq-ans">建议从 A 级且节点完整的条目入手，例如选秀剪辑争议或赛事判罚争议。它们的证据结构清晰，能帮你先建立“什么样的材料算强证据”的判断标准，再看 B、C 级就不容易被带偏。</div>
+        </details>
+        <details>
+          <summary>直播翻车和短视频剪辑争议有什么区别？</summary>
+          <div class="faq-ans">直播翻车是即时反应被截取，争议点在于是否断章取义；短视频剪辑争议则是二创版本与原片的差异，争议点在于删减是否改变了原意。前者看完整录屏，后者看原片时间码对照。</div>
+        </details>
+        <details>
+          <summary>品牌方或经纪公司的公告能直接当结论吗？</summary>
+          <div class="faq-ans">不能。这类公告属于利益相关方叙述，需要与用户提交的截图、第三方报道交叉。档案会把公告与对立材料并列展示，并标注公告发布时间与争议爆发时间的先后关系。</div>
+        </details>
+        <details>
+          <summary>被标注“已辟谣”的条目还会保留吗？</summary>
+          <div class="faq-ans">会保留，但会移到辟谣分区并注明辟谣依据。保留的原因是同一说法可能再次传播，留下记录能减少重复误导。目前已辟谣条目共 132 条。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8. 用户评论 -->
+    <section class="section" id="comments">
+      <div class="section-head">
+        <h2 class="section-title">社区讨论</h2>
+        <span class="section-sub">围绕具体条目，允许中性评价</span>
+      </div>
+      <div class="comments">
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#e8434f">阿</span><span class="comment-name">阿柴不熬夜</span><span class="comment-meta">12-03</span></div>
+          <p class="comment-text">选秀二公那条把计时屏照片放出来之后，投票顺序的问题基本能看明白了，比单看口述靠谱得多。</p>
+          <span class="comment-ref">评论《某选秀二公剪辑版本差异》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#4fb6c9">清</span><span class="comment-name">清风渡口</span><span class="comment-meta">12-03</span></div>
+          <p class="comment-text">价格口误那个补偿范围写得不清楚，公告说“受影响订单”，但没给判定标准，还在观望。</p>
+          <span class="comment-ref">评论《带货主播价格口误事件》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#e6b455">南</span><span class="comment-name">南巷旧人</span><span class="comment-meta">12-02</span></div>
+          <p class="comment-text">美妆退换货那条三种客服口径放在一起看确实明显，同一活动规则能给出三种说法，有点离谱。</p>
+          <span class="comment-ref">评论《某美妆品牌退换货扯皮记录》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#8e6bd4">橙</span><span class="comment-name">橙子汽水</span><span class="comment-meta">12-02</span></div>
+          <p class="comment-text">集资账目那条我持中立态度，公示表确实有价差，但也可能是批量采购的渠道不同，等补充说明。</p>
+          <span class="comment-ref">评论《生日应援集资账目质疑》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#4fa87a">半</span><span class="comment-name">半盏灯火</span><span class="comment-meta">12-01</span></div>
+          <p class="comment-text">搬运视频那条的对照表做得好，原片 14 分钟剪成 40 秒，被删的段落标得很清楚。</p>
+          <span class="comment-ref">评论《搬运视频断章取义争议》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#c95b8e">夜</span><span class="comment-name">夜航西飞</span><span class="comment-meta">12-01</span></div>
+          <p class="comment-text">赛事判罚那个补时计算方式，官方说明看完还是有点绕，希望有人能画个时间轴。</p>
+          <span class="comment-ref">评论《城市赛决赛计时争议》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#5b7fc9">一</span><span class="comment-name">一只咸鱼</span><span class="comment-meta">11-30</span></div>
+          <p class="comment-text">违约金那两版合同差得挺多，2021 版和 2023 版并列放一起，条款位置标得挺细。</p>
+          <span class="comment-ref">评论《练习生解约违约金争议》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#e8434f">小</span><span class="comment-name">小满未满</span><span class="comment-meta">11-30</span></div>
+          <p class="comment-text">赠品那条我下过单，确实没发，客服说是“数量有限先到先得”，但活动页根本没写这句。</p>
+          <span class="comment-ref">评论《赠品未发货集体投诉》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#4fb6c9">听</span><span class="comment-name">听雨眠</span><span class="comment-meta">11-29</span></div>
+          <p class="comment-text">综艺镜头删减那条对比了两版预告，删的镜头其实不多，但位置很关键，看懂了。</p>
+          <span class="comment-ref">评论《某综艺嘉宾镜头删减争议》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#e6b455">慢</span><span class="comment-name">慢热患者</span><span class="comment-meta">11-29</span></div>
+          <p class="comment-text">搬运署名那条原作者给了发布后台时间戳，这个证据就硬多了，B 级评得合理。</p>
+          <span class="comment-ref">评论《短视频账号搬运署名争议》</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#8e6bd4">三</span><span class="comment-name">三分钟热度</span><span class="comment-meta">11-28</span></div>
+          <p class="comment-text">建议档案里把“已辟谣”的条目也放个入口，有些说法隔一阵又冒出来，找起来挺费劲。</p>
+          <span class="comment-ref">社区建议</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#4fa87a">木</span><span class="comment-name">木木不困</span><span class="comment-meta">11-28</span></div>
+          <p class="comment-text">整体看下来 A 级条目确实少，大部分还是 B 级，这个分级标准我觉得挺克制的。</p>
+          <span class="comment-ref">社区讨论</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#c95b8e">暖</span><span class="comment-name">暖阳小筑</span><span class="comment-meta">11-27</span></div>
+          <p class="comment-text">有些条目摘要写得比原片还长，希望能再短一点，手机上翻起来累。</p>
+          <span class="comment-ref">社区建议</span>
+        </div>
+
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" style="background:#5b7fc9">深</span><span class="comment-name">深海鱼罐头</span><span class="comment-meta">11-27</span></div>
+          <p class="comment-text">选秀剪辑那类争议，最需要的就是原始素材，光靠口述真的没法判断，这点做得对。</p>
+          <span class="comment-ref">评论《某选秀二公剪辑版本差异》</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 9. 相关资讯 -->
+    <section class="section" id="news">
+      <div class="section-head">
+        <h2 class="section-title">相关资讯</h2>
+        <a class="section-link" href="#updates">更多动态</a>
+      </div>
+      <div class="news">
+
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-xuanxiu12/600/400" alt="选秀节目剪辑争议资讯配图" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="news-date">2026-12-03</div>
+            <h3 class="news-title"><a href="#deep">选秀节目组回应二公剪辑质疑，承诺公布完整投票记录</a></h3>
+            <p class="news-sum">节目组称将在一周内公开投票环节原始记录，档案已标记为“待验证承诺”，届时同步更新可信度。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-zhibo08/600/400" alt="直播带货补偿公告资讯配图" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="news-date">2026-12-02</div>
+            <h3 class="news-title"><a href="#deep">带货价格口误事件补偿方案落地，退款覆盖三类订单</a></h3>
+            <p class="news-sum">平台公告明确按实付差额退款，档案补入公告全文与受影响订单判定标准。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-pinpai21/600/400" alt="美妆品牌售后规则资讯配图" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="news-date">2026-12-01</div>
+            <h3 class="news-title"><a href="#deep">美妆品牌统一售后口径，退换货规则改为单一版本</a></h3>
+            <p class="news-sum">此前三种客服答复口径已合并，档案新增“规则统一”节点，历史截图仍保留备查。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-jianji33/600/400" alt="短视频二创剪辑规范资讯配图" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="news-date">2026-11-30</div>
+            <h3 class="news-title"><a href="#deep">短视频二创标注规范更新，搬运需保留原片时间码</a></h3>
+            <p class="news-sum">新规要求二创版本标注素材来源与删减段落，断章取义类争议的判断依据更清晰。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-heyue17/600/400" alt="练习生合约条款资讯配图" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="news-date">2026-11-29</div>
+            <h3 class="news-title"><a href="#deep">练习生合约违约金条款曝光，两版合同差异集中培训费</a></h3>
+            <p class="news-sum">差异主要集中在培训费用是否计入违约金基数，档案按签约年份分组并列展示。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <div class="news-thumb"><img src="https://picsum.photos/seed/zixun-fensi44/600/400" alt="应援集资账目公示资讯配图" width="600" height="400" loading="lazy"></div>
+          <div>
+            <div class="news-date">2026-11-28</div>
+            <h3 class="news-title"><a href="#deep">应援站发布集资账目补充说明，物料单价争议仍未闭环</a></h3>
+            <p class="news-sum">补充说明解释了采购渠道差异，但未提供发票，档案维持 B 级评级。</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 10. 相关推荐 -->
+    <section class="section" id="related">
+      <div class="section-head">
+        <h2 class="section-title">延伸方向</h2>
+        <span class="section-sub">从条目延伸到类型与判断方法</span>
+      </div>
+      <div class="rel-tags">
+        <a href="#deep">录屏证据怎么读</a>
+        <a href="#deep">时间码对照方法</a>
+        <a href="#deep">客服口径差异</a>
+        <a href="#guide">强证据与弱证据</a>
+        <a href="#faq">可信度分级标准</a>
+        <a href="#news">二创标注规范</a>
+        <a href="#deep">合同条款差异比对</a>
+        <a href="#faq">已辟谣条目查询</a>
+      </div>
+    </section>
+
+    <!-- 11. 补充板块：榜单 + 时间线 -->
+    <section class="section" id="rank">
+      <div class="section-head">
+        <h2 class="section-title">本周档案热度榜</h2>
+        <span class="section-sub">按社区讨论量与收藏数综合排序</span>
+      </div>
+      <div class="rank">
+        <div class="rank-item">
+          <span class="rank-no">01</span>
+          <div><div class="rank-name">某选秀二公剪辑版本差异</div><div class="rank-sub">选秀争议 · A 级 · 6 个节点</div></div>
+          <span class="rank-val">9.4</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">02</span>
+          <div><div class="rank-name">带货主播价格口误事件</div><div class="rank-sub">直播翻车 · A 级 · 5 个节点</div></div>
+          <span class="rank-val">8.9</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">03</span>
+          <div><div class="rank-name">生日应援集资账目质疑</div><div class="rank-sub">粉丝圈层 · B 级 · 4 个节点</div></div>
+          <span class="rank-val">8.7</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">04</span>
+          <div><div class="rank-name">某美妆品牌退换货扯皮记录</div><div class="rank-sub">品牌公关 · B 级 · 7 个节点</div></div>
+          <span class="rank-val">8.2</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">05</span>
+          <div><div class="rank-name">练习生解约违约金争议</div><div class="rank-sub">艺人合约 · B 级 · 6 个节点</div></div>
+          <span class="rank-val">8.0</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">06</span>
+          <div><div class="rank-name">城市赛决赛计时争议</div><div class="rank-sub">赛事判罚 · A 级 · 3 个节点</div></div>
+          <span class="rank-val">7.6</span>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-top:34px">
+        <h2 class="section-title">近期事件时间线</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026-12-03</div>
+          <div class="tl-title">选秀节目组承诺公布完整投票记录</div>
+          <div class="tl-desc">档案标记为待验证承诺，一周内若无公开材料，可信度评级将下调。</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-12-02</div>
+          <div class="tl-title">带货价格口误补偿方案落地</div>
+          <div class="tl-desc">退款范围覆盖三类订单，用户提交的订单号核对进度同步更新。</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-12-01</div>
+          <div class="tl-title">美妆品牌统一售后规则口径</div>
+          <div class="tl-desc">三种客服答复合并为单一版本，历史截图保留备查。</div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026-11-30</div>
+          <div class="tl-title">短视频二创标注规范更新</div>
+          <div class="tl-desc">搬运内容需保留原片时间码，断章取义争议判断依据更清晰。</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ============ 页尾 ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg width="28" height="28" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="10" fill="#8e1f2c"/>
+            <path d="M11 13h18v3.4H11zM11 19.2h12v3.4H11zM11 25.4h18v3.4H11z" fill="#fff" opacity=".9"/>
+          </svg>
+          <span class="brand-text" style="font-size:17px">9l黑<em>爆料</em>网</span>
+        </div>
+        <p class="footer-desc">把网络爆料整理成可追溯档案：事件名、时间、出处线索与可信度分层。所有条目均标注证据类型，引用前请自行核对原始材料。</p>
+      </div>
+      <div>
+        <div class="footer-h">档案频道</div>
+        <div class="footer-links">
+          <a href="#categories">选秀争议</a>
+          <a href="#categories">直播翻车</a>
+          <a href="#categories">品牌公关</a>
+          <a href="#categories">粉丝圈层</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-h">阅读工具</div>
+        <div class="footer-links">
+          <a href="#deep">可信度分级说明</a>
+          <a href="#guide">观看路径</a>
+          <a href="#faq">常见问题</a>
+          <a href="#rank">热度榜</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-h">社区</div>
+        <div class="footer-links">
+          <a href="#comments">讨论区</a>
+          <a href="#news">相关资讯</a>
+          <a href="#related">延伸方向</a>
+          <a href="#updates">更新日志</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 9l黑爆料网 · 档案内容为社区整理，<b>不构成事实认定</b>，转载须注明出处。</span>
+      <span>已归档 <b>1,286</b> 条 · 已辟谣 <b>132</b> 条 · 数据最后更新 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 检索档案：在页面可见条目里做本地查找
+  var btn = document.getElementById('jumpSearch');
+  if(!btn) return;
+  var box = null;
+
+  function buildBox(){
+    box = document.createElement('div');
+    box.setAttribute('role','search');
+    box.style.cssText = 'position:fixed;z-index:120;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,480px);background:#161a24;border:1px solid #262c3c;border-radius:12px;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.6);';
+    box.innerHTML =
+      '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">' +
+        '<strong style="font-size:14px;color:#e7eaf1">检索档案（本地查找）</strong>' +
+        '<button type="button" id="clsSearch" style="background:none;border:0;color:#9aa3b6;font-size:18px;line-height:1;cursor:pointer">×</button>' +
+      '</div>' +
+      '<input id="searchInput" type="search" placeholder="输入条目名、类型词，如：选秀、售后、违约金" ' +
+        'style="width:100%;background:#0d0f14;border:1px solid #262c3c;border-radius:8px;padding:10px 12px;color:#e7eaf1;font-size:14px;outline:none">' +
+      '<div id="searchResult" style="margin-top:12px;font-size:13px;color:#9aa3b6;max-height:240px;overflow:auto;line-height:1.7"></div>';
+    document.body.appendChild(box);
+    var input = box.querySelector('#searchInput');
+    var result = box.querySelector('#searchResult');
+    var items = Array.prototype.slice.call(document.querySelectorAll('.card-title, .update-name, .news-title, .rank-name'));
+
+    function run(){
+      var q = (input.value || '').trim();
+      if(!q){
+        result.innerHTML = '<span style="color:#6d768c">输入关键词开始查找，范围覆盖精选档案、更新条目、资讯与榜单。</span>';
+        return;
+      }
+      var hits = items.filter(function(el){
+        return el.textContent.indexOf(q) > -1;
+      }).slice(0,10);
+      if(!hits.length){
+        result.innerHTML = '<span style="color:#e8434f">没有找到与「' + q.replace(/[<>&]/g,'') + '」相关的条目，换个类型词试试，如：剪辑、售后、合约。</span>';
+        return;
+      }
+      result.innerHTML = hits.map(function(el){
+        return '<a href="' + (el.querySelector('a') ? el.querySelector('a').getAttribute('href') : '#featured') + '" ' +
+               'style="display:block;padding:6px 0;color:#c3cadb;border-bottom:1px dashed #1f2534" ' +
+               'data-search-link="1">' + el.textContent + '</a>';
+      }).join('');
+      result.querySelectorAll('[data-search-link]').forEach(function(a){
+        a.addEventListener('click', close);
+      });
+    }
+    input.addEventListener('input', run);
+    run();
+    setTimeout(function(){ input.focus(); }, 30);
+
+    box.querySelector('#clsSearch').addEventListener('click', close);
+    box.addEventListener('keydown', function(e){
+      if(e.key === 'Escape') close();
+    });
+    document.addEventListener('keydown', escClose);
+    function escClose(e){ if(e.key === 'Escape') close(); }
+    function close(){
+      if(box && box.parentNode) box.parentNode.removeChild(box);
+      box = null;
+      document.removeEventListener('keydown', escClose);
+      btn.focus();
+    }
+    box._close = close;
+  }
+
+  btn.addEventListener('click', function(){
+    if(box && box._close){ box._close(); } else { buildBox(); }
+  });
+})();
+</script>
+</body>
+  </html>
